@@ -6,8 +6,16 @@
 
 ## 📋 Sobre o projeto
 
-Este projeto automatiza a organização de dados em planilhas Excel, separando informações de pessoas por **bairro**.  
-A partir de uma aba chamada **"Base de Dados"**, o script percorre todas as linhas e distribui os registros em novas abas correspondentes a cada bairro encontrado.
+O projeto **Organização de Planilhas por Bairro** automatiza a tarefa de dividir uma lista de pessoas em abas do Excel conforme o bairro.
+
+### Como funciona na prática
+
+1. Use a aba **Base de Dados** de `Bairros.xlsx` com data de nascimento, nome e bairro. O script lê cada linha e cria uma aba quando encontra um bairro ainda sem destino.
+2. Os dados e a formatação das células são copiados para as abas correspondentes. O resultado é salvo em `Bairros_organizados.xlsx`.
+
+### Como o projeto é construído
+
+O Python usa openpyxl para ler o arquivo, criar abas e preservar a formatação. O relatório fica em um novo arquivo para manter a planilha de entrada.
 
 ## ✨ Funcionalidades
 
@@ -26,7 +34,7 @@ A partir de uma aba chamada **"Base de Dados"**, o script percorre todas as linh
 
 | Arquivo | Finalidade |
 | --- | --- |
-| `desafio_bairros.py` | Script principal. |
+| `app.py` | Script principal. |
 | `Bairros.xlsx` | Planilha de entrada. |
 | `Bairros_organizados.xlsx` | Planilha de saída, com uma aba por bairro. |
 
@@ -37,7 +45,7 @@ A partir de uma aba chamada **"Base de Dados"**, o script percorre todas as linh
 
    ```bash
    python -m pip install openpyxl
-   python desafio_bairros.py
+   python app.py
    ```
 
 ## 👨‍💻 Desenvolvedor
