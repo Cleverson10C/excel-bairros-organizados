@@ -32,11 +32,13 @@ O Python usa openpyxl para ler o arquivo, criar abas e preservar a formatação.
 
 ## 🗂️ Estrutura do projeto
 
-| Arquivo | Finalidade |
-| --- | --- |
-| `app.py` | Script principal. |
-| `Bairros.xlsx` | Planilha de entrada. |
-| `Bairros_organizados.xlsx` | Planilha de saída, com uma aba por bairro. |
+```text
+excel-bairros-organizados/
+├── app.py                    # Distribui os registros por bairro e copia a formatação das células
+├── Bairros.xlsx              # Planilha de entrada com a aba Base de Dados
+├── Bairros_organizados.xlsx  # Planilha de saída com uma aba por bairro
+└── README.md                 # Documentação do projeto
+```
 
 ## 🚀 Como executar
 
